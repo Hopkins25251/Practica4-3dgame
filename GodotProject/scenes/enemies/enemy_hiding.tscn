@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://d4x5c6v7b8oa"]
+
+[ext_resource type="Script" path="res://scripts/enemy_hiding.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://models/Dummy_Base.gltf" id="2_model"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_enemy"]
+radius = 0.5
+height = 2.0
+
+[node name="EnemyHiding" type="CharacterBody3D" groups=["Enemies"]]
+collision_layer = 4
+collision_mask = 7
+script = ExtResource("1_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_enemy")
+
+[node name="Dummy_Base" parent="." instance=ExtResource("2_model")]

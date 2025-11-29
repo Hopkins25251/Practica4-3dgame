@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://das7r6t302x4"]
+
+[ext_resource type="Script" uid="uid://ckld00c812va7" path="res://scripts/coin.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://8l4kxrhw3b5u" path="res://models/Coin_A.gltf" id="2_model"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1"]
+radius = 0.5
+
+[node name="Coin" type="Area3D" groups=["Coins"]]
+collision_layer = 8
+collision_mask = 3
+script = ExtResource("1_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.9659258, 0.25881904, 0, -0.25881904, 0.9659258, 0, 0, 0, 1, 0, 0.3, 0)
+shape = SubResource("SphereShape3D_1")
+
+[node name="Coin_A" parent="." instance=ExtResource("2_model")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

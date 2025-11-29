@@ -1,0 +1,16 @@
+res://scripts/main_menu.gd
+res://scripts/hud.gd
+res://scripts/player.gd
+res://scripts/enemy_boss.gd
+res://scripts/enemy_chaser.gd
+res://scripts/enemy_hiding.gd
+res://scripts/enemy_patrol.gd
+res://scripts/enemy_shooter.gd
+res://scripts/projectile.gd
+res://scenes/player/player.tscn
+res://scripts/coin.gd
+res://scenes/levels/level_1.tscn
+res://scenes/items/coin.tscn
+res://scenes/enemies/projectile.tscn
+res://models/new_atlas_texture.tres
+res://scenes/ui/main_menu.tscn
